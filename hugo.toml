@@ -1,0 +1,22 @@
+baseURL = "https://ptycoin.com/"
+languageCode = "en-us"
+title = "PTYcoin"
+theme = "hugo-theme-stack"
+
+[params]
+  description = "Crypto news, project analysis, and Latin American coverage"
+  defaultTheme = "dark"
+
+[menu]
+  [[menu.main]]
+    name = "News"
+    url = "/news/"
+    weight = 1
+  [[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 2
+  [[menu.main]]
+    name = "Latin America"
+    url = "/latin-america/"
+    weight = 3
